@@ -1,0 +1,35 @@
+name: Feature request
+description: Something K8sDesk doesn't do yet, or could do better.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The task or problem behind the request. This matters more than the solution.
+      placeholder: "When a rollout is stuck I want to see which ReplicaSet is failing without opening each one."
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like K8sDesk to do?
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+      description: kubectl commands, another tool, or not at all.
+  - type: dropdown
+    id: importance
+    attributes:
+      label: How much would this matter to you?
+      options:
+        - Nice to have
+        - I'd use it weekly
+        - I'd use it daily
+        - I can't use K8sDesk without it
+    validations:
+      required: true
